@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  color: rgb(31, 31, 31);
+}
+
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  color: red;
+}
+
+h2 {
+  color:  rgb(255, 140, 0);
+}
+
+/* Button */
+.btn {
+  background: rgb(205, 1, 1);
+  color: rgb(31, 31, 31);
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgb(255, 179, 0);
+  color:  rgb(31, 31, 31);
+}
+
+/* Card UI */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffeeee;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: rgb(254, 56, 56);
+}
+
+.selected {
+  margin-top: 20px;
+  color: rgb(255, 179, 0);
+}
